@@ -1,4 +1,4 @@
-package dev.lpa;
+package dev.lpa.Challenges;
 
 import java.util.Arrays;
 import java.util.Scanner;
