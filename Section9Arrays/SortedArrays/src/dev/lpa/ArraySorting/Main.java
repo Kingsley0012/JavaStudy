@@ -1,14 +1,12 @@
+package dev.lpa.ArraySorting;
+
 import java.util.Arrays;
-import java.util.Collection;
-import java.util.Collections;
 import java.util.Random;
 
 public class Main {
     public static void main(String[] args) {
         int[] myArray = RandomArray(10);
-        System.out.println(Arrays.toString(myArray));
-        Arrays.sort(myArray);
-        System.out.println(Arrays.toString(myArray));
+
 
 
         int[] sortedArray = new int[myArray.length];
@@ -17,7 +15,11 @@ public class Main {
             sortedArray[num] = myArray[i];
             num++;
         }
-        System.out.println(Arrays.toString(sortedArray));
+        int numberLocation = 0;
+        for (int i : sortedArray) {
+            System.out.printf("Element %d contents %d %n",numberLocation, i);
+            numberLocation++;
+        }
     }
     public static int[] RandomArray(int arrayLength){
         Random random = new Random();
